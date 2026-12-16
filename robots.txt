@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lutonpestcontrol.co.uk/sitemap.xml
+Sitemap: https://glasgowpestcontrol.co.uk/sitemap.xml

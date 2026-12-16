@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "luton-pest-control",
-  "compatibility_date": "2026-12-13",
+  "name": "glasgow-pest-control",
+  "compatibility_date": "2026-12-16",
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page",

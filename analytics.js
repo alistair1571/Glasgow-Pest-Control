@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var GA4_MEASUREMENT_ID = '';
-  var SITE_ID = 'luton_pest_control';
+  var SITE_ID = 'glasgow_pest_control';
   var OPT_OUT_KEY = 'analyticsOptOut';
 
   if (!/^G-[A-Z0-9]+$/.test(GA4_MEASUREMENT_ID) || window.__ga4Loaded) return;
